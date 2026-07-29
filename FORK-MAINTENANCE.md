@@ -26,7 +26,7 @@ Local fixes not yet in upstream. Each is proposed as a PR (see below); when a PR
 
 | # | Patch | Commit | Upstream PR | Status |
 |---|-------|--------|-------------|--------|
-| — | _none currently carried_ | | | |
+| 1 | Multi-instance support: `QGIS_MCP_INSTANCES` + per-instance connection pool/lock, `instance` parameter on every tool, `list_qgis_instances` | _see `feat/multi-instance`_ | _not yet proposed_ | Carried — PR candidate |
 
 Previously carried, now upstream (dropped on the 2026-07-27 sync):
 - `set_layer_order` tree-reorder fix — merged as upstream PR #19.
