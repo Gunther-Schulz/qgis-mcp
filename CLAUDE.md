@@ -90,3 +90,7 @@ See the `qgis-mcp-tools` skill (`.claude/skills/qgis-mcp-tools/SKILL.md`) for th
 ## Release, Linting, and Plugin Installation
 
 See the `release-checklist` skill (`.claude/skills/release-checklist/SKILL.md`) for version-sync steps (pyproject.toml/metadata.txt/uv.lock + changelog), the dev→main fast-forward requirement before tagging, pre-upload linting (ruff + flake8), and plugin installation.
+
+## Role files
+
+- `FORK-MAINTENANCE.md` — the fork-sync discipline: this clone tracks upstream `nkarasiak/qgis-mcp`, carries the fewest local patches, and pushes genuinely useful fixes upstream. Read it before adding any local patch, and record divergences there rather than only in a commit message.
